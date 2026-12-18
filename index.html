@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#2c382d">
+    <meta name="description" content="A taste of Mithila in every sip. Visit Mithila Chiya Panchayat in Dhalkebar for chiya, local flavors, and good company.">
+    <title>Mithila Chiya Panchayat — A taste of Mithila in every sip</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="topline">
+      <span class="topline__ornament" aria-hidden="true">✳</span>
+      <p>A taste of Mithila in every sip</p>
+      <span class="topline__ornament" aria-hidden="true">✳</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Mithila Chiya Panchayat home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M24 3v7M24 38v7M3 24h7M38 24h7M9.15 9.15l5 5m19.7 19.7 5 5m0-29.7-5 5m-19.7 19.7-5 5" />
+            <circle cx="24" cy="24" r="10" />
+            <circle cx="24" cy="24" r="3" />
+          </svg>
+        </span>
+        <span class="brand__words">
+          <strong>Mithila Chiya</strong>
+          <span>PANCHAYAT · DHALKEBAR</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit us</a>
+        <a class="nav-order" href="tel:+9779747717964">Order / Reserve <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__image" role="img" aria-label="The illuminated Mithila Chiya Panchayat entrance at night"></div>
+        <div class="hero__shade"></div>
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light"><span></span> Culture · Peace · Togetherness</p>
+          <h1 id="hero-title">A little pause.<br>A lot of <em>Mithila.</em></h1>
+          <p class="hero__copy">Come for the chiya. Stay for the stories, the flavors, and the feeling of being right at home.</p>
+          <div class="hero__actions">
+            <a class="button button--gold" href="#menu">Explore our menu <span aria-hidden="true">↓</span></a>
+            <a class="text-link text-link--light" href="#visit">Find us <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero__note">
+          <span class="hero__note-icon" aria-hidden="true">✳</span>
+          <span>Good vibes, great taste,<br>unforgettable moments.</span>
+        </div>
+        <a class="hero__scroll" href="#story" aria-label="Scroll to our story"><span></span> Scroll to explore</a>
+      </section>
+
+      <section class="intro section-pad" id="story" aria-labelledby="story-title">
+        <div class="intro__art" role="img" aria-label="Guests posing in front of a traditional Mithila mural">
+          <span class="art-caption">CULTURE IN EVERY CORNER</span>
+        </div>
+        <div class="intro__copy">
+          <p class="eyebrow"><span></span> A neighborhood gathering place</p>
+          <h2 id="story-title">More than a cup.<br><em>A feeling.</em></h2>
+          <p class="intro__body">Located in the heart of Dhalkebar, Mithila Chiya Panchayat is a cultural tea cafe built around three simple promises: culture, peace, and togetherness. With traditional Mithila motifs, warm hospitality, and locally inspired flavors, it’s a place for casual meetups, quiet afternoons, and memorable conversations over a cup of chiya.</p>
+          <a class="text-link" href="#visit">Come feel at home <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="intro__pillars" aria-label="Our values">
+          <div><span>01</span><strong>Culture</strong></div>
+          <div><span>02</span><strong>Peace</strong></div>
+          <div><span>03</span><strong>Togetherness</strong></div>
+        </div>
+      </section>
+
+      <section class="menu-section section-pad" id="menu" aria-labelledby="menu-title">
+        <div class="menu-section__heading">
+          <div>
+            <p class="eyebrow eyebrow--light"><span></span> Made for the moment</p>
+            <h2 id="menu-title">Good things,<br><em>on the table.</em></h2>
+          </div>
+          <p class="menu-section__aside">A little something to sip, share, and savor.<br><span>All prices in NPR · Menu favorites</span></p>
+        </div>
+        <div class="menu-filters" role="group" aria-label="Filter menu items">
+          <button class="menu-filter is-active" type="button" data-filter="all" aria-pressed="true">All favorites</button>
+          <button class="menu-filter" type="button" data-filter="chiya" aria-pressed="false">Chiya & drinks</button>
+          <button class="menu-filter" type="button" data-filter="bites" aria-pressed="false">Bites</button>
+          <button class="menu-filter" type="button" data-filter="mains" aria-pressed="false">Momo & mains</button>
+        </div>
+        <div class="menu-cards" aria-live="polite">
+          <article class="dish-card" data-category="chiya">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Signature chiya</span><b>Rs. 55</b></div><h3>Panchayat Special Chiya</h3><p>Our signature pour, best enjoyed slowly and shared generously.</p><span class="dish-card__tag">House favorite</span></div>
+          </article>
+          <article class="dish-card" data-category="chiya">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Signature pairing</span><b>Ask us</b></div><h3>Tea with Bun Maska</h3><p>A much-loved chiya-time pairing. Call us for today’s price.</p><span class="dish-card__tag">Panchayat favorite</span></div>
+          </article>
+          <article class="dish-card" data-category="chiya">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Chiya</span><b>Rs. 30</b></div><h3>Normal Chiya</h3><p>Simple, familiar, just right for a little pause.</p><span class="dish-card__tag">Classic</span></div>
+          </article>
+          <article class="dish-card" data-category="chiya">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Warm & soothing</span><b>Rs. 70</b></div><h3>Hot Lemon / With Honey</h3><p>A bright, soothing sip with the option to add honey.</p><span class="dish-card__tag">Made to order</span></div>
+          </article>
+          <article class="dish-card" data-category="chiya">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Masala soda</span><b>Rs. 100</b></div><h3>Masala Coke / Sprite / Dew</h3><p>A fizzy favorite with a lively masala twist.</p><span class="dish-card__tag">Refreshing</span></div>
+          </article>
+          <article class="dish-card" data-category="chiya">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Cold drinks</span><b>Rs. 65</b></div><h3>Coke / Fanta / Sprite / Dew</h3><p>Pick your favorite and enjoy it chilled.</p><span class="dish-card__tag">Cold & fizzy</span></div>
+          </article>
+          <article class="dish-card" data-category="bites">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Street-food favorite</span><b>Rs. 150</b></div><h3>Chatpate</h3><p>A crunchy, tangy, flavor-packed local favorite.</p><span class="dish-card__tag">Big flavor</span></div>
+          </article>
+          <article class="dish-card" data-category="bites">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Shareable snack</span><b>Rs. 200</b></div><h3>Chips Chilly</h3><p>Crispy chips tossed with a lively, spicy kick.</p><span class="dish-card__tag">A little spicy</span></div>
+          </article>
+          <article class="dish-card" data-category="bites">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Local-style bite</span><b>Rs. 160</b></div><h3>Peanut Sadeko</h3><p>A lively, savory snack made for sharing.</p><span class="dish-card__tag">Made for sharing</span></div>
+          </article>
+          <article class="dish-card" data-category="bites">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Chicken snack</span><b>Rs. 320</b></div><h3>Chicken Lollipop</h3><p>Golden, savory, and satisfying with every bite.</p><span class="dish-card__tag">Non-veg</span></div>
+          </article>
+          <article class="dish-card" data-category="mains">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Steamed</span><b>Rs. 180</b></div><h3>Chicken Mo:mo</h3><p>A much-loved classic, served warm and ready to share.</p><span class="dish-card__tag">Non-veg</span></div>
+          </article>
+          <article class="dish-card" data-category="mains">
+            <div class="dish-card__body"><div class="dish-card__meta"><span>Wok favorite</span><b>Rs. 160</b></div><h3>Chicken Chowmein</h3><p>Comforting noodles, full of flavor and served hot.</p><span class="dish-card__tag">Non-veg</span></div>
+          </article>
+        </div>
+        <div class="menu-section__foot">
+          <span>Prices may change. Ask us about today’s favorites.</span>
+          <a class="text-link text-link--light" href="tel:+9779747717964">Call to order <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="moments section-pad" id="gallery" aria-labelledby="moments-title">
+        <div class="moments__heading">
+          <p class="eyebrow"><span></span> Make yourself at home</p>
+          <h2 id="moments-title">Stay for the <em>little things.</em></h2>
+        </div>
+        <div class="moments-grid">
+          <article class="moment">
+            <span class="moment__number">01</span>
+            <span class="moment__icon" aria-hidden="true">✳</span>
+            <h3>Mithila all around</h3>
+            <p>Traditional art and cultural details make every visit feel a little more special.</p>
+          </article>
+          <article class="moment">
+            <span class="moment__number">02</span>
+            <span class="moment__icon moment__icon--mirror" aria-hidden="true">◉</span>
+            <h3>Catch your good side</h3>
+            <p>Find our selfie mirror, gather your people, and take home a happy memory.</p>
+          </article>
+          <article class="moment">
+            <span class="moment__number">03</span>
+            <span class="moment__icon" aria-hidden="true">♡</span>
+            <h3>Room for everyone</h3>
+            <p>Easygoing, group-friendly, and welcoming for little ones, too.</p>
+          </article>
+          <article class="moment">
+            <span class="moment__number">04</span>
+            <span class="moment__icon" aria-hidden="true">⌖</span>
+            <h3>Easy to drop by</h3>
+            <p>Free street parking nearby makes your neighborhood visit that much easier.</p>
+          </article>
+        </div>
+        <div class="gallery-heading">
+          <p class="eyebrow"><span></span> A peek inside</p>
+          <h3>The Panchayat, <em>in pictures.</em></h3>
+        </div>
+        <div class="gallery-grid" aria-label="Cafe atmosphere gallery">
+          <figure class="gallery-photo gallery-photo--one"><img src="references/1.jpg" alt="The warmly lit entrance to Mithila Chiya Panchayat" loading="lazy"><figcaption>Come on in</figcaption></figure>
+          <figure class="gallery-photo gallery-photo--two"><img src="references/pics%20with%20some%20customers.jpg" alt="Guests in front of the cafe’s traditional Mithila mural" loading="lazy"><figcaption>Made for togetherness</figcaption></figure>
+          <figure class="gallery-photo gallery-photo--three"><img src="references/something%20like%20coffe%20i%20dont%20know%20name.jpg" alt="A chilled drink served at the cafe" loading="lazy"><figcaption>Take a little pause</figcaption></figure>
+          <figure class="gallery-photo gallery-photo--four"><img src="references/snacks2.jpg" alt="A plate of assorted savory snacks" loading="lazy"><figcaption>Something to share</figcaption></figure>
+          <figure class="gallery-photo gallery-photo--five"><img src="references/snacks.jpg" alt="Freshly prepared snacks served with dip" loading="lazy"><figcaption>A taste of the neighborhood</figcaption></figure>
+        </div>
+        <blockquote class="quote">
+          <span aria-hidden="true">“</span>
+          <p>“The taste of Mithila, service and overall atmosphere is wow.”</p>
+          <footer><span class="quote__stars" aria-label="5 out of 5 stars">★★★★★</span><span>Guest review · Google</span></footer>
+        </blockquote>
+      </section>
+
+      <section class="delivery">
+        <div class="delivery__pattern" aria-hidden="true"></div>
+        <div class="delivery__content">
+          <p class="eyebrow eyebrow--light"><span></span> Your favorites, brought to you</p>
+          <h2>Chiya at home?<br><em>We’ve got you.</em></h2>
+          <p>Enjoy free home delivery within Dhalkebar. Give us a call and we’ll get your order started.</p>
+          <a class="button button--cream" href="tel:+9779747717964">Call +977 9747717964 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="delivery__stamp" aria-hidden="true"><span>FREE</span><strong>HOME<br>DELIVERY</strong><small>WITHIN DHALKEBAR</small></div>
+      </section>
+
+      <section class="visit section-pad" id="visit" aria-labelledby="visit-title">
+        <div class="visit__copy">
+          <p class="eyebrow"><span></span> Your table is waiting</p>
+          <h2 id="visit-title">Find your way<br><em>to the good stuff.</em></h2>
+          <p class="visit__address">WXF4+8HF, Dhalkebar<br>Mithila Municipality, Dhanusha<br>Madhesh Province 45600, Nepal</p>
+          <div class="visit__contact">
+            <a href="tel:+9779747717964">Delivery: +977 9747717964</a>
+            <a href="tel:+9779701254912">Also listed: +977 970-1254912</a>
+          </div>
+          <div class="visit__links">
+            <a class="button button--green" href="https://www.google.com/maps/search/?api=1&amp;query=Mithila+Chiya+Panchayat%2C+Dhalkebar%2C+Nepal" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="tel:+9779747717964">Call us <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="visit__hours"><span class="status-dot"></span> Hours may vary — please call ahead to confirm.</p>
+          <div class="visit__social" aria-label="Social media">
+            <a href="https://www.tiktok.com/@mithila.chiya.pan" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+            <a href="https://www.instagram.com/mithilachiyapanchayat/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            <a href="https://www.facebook.com/100086341957090" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+          </div>
+        </div>
+        <a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=Mithila+Chiya+Panchayat%2C+Dhalkebar%2C+Nepal" target="_blank" rel="noopener noreferrer" aria-label="Open Mithila Chiya Panchayat in Google Maps">
+          <div class="map-card__grid" aria-hidden="true"></div>
+          <span class="map-card__road map-card__road--one" aria-hidden="true"></span>
+          <span class="map-card__road map-card__road--two" aria-hidden="true"></span>
+          <span class="map-card__pin" aria-hidden="true"><span>✳</span></span>
+          <span class="map-card__label"><strong>Mithila Chiya Panchayat</strong><small>Dhalkebar, Nepal <span aria-hidden="true">↗</span></small></span>
+          <span class="map-card__north" aria-hidden="true">N ↑</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="brand brand--footer" href="#home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 3v7M24 38v7M3 24h7M38 24h7M9.15 9.15l5 5m19.7 19.7 5 5m0-29.7-5 5m-19.7 19.7-5 5" /><circle cx="24" cy="24" r="10" /><circle cx="24" cy="24" r="3" /></svg>
+          </span>
+          <span class="brand__words"><strong>Mithila Chiya</strong><span>PANCHAYAT · DHALKEBAR</span></span>
+        </a>
+        <p class="footer-tagline">Where every corner tells a story<br>of culture, peace & togetherness.</p>
+        <div class="footer-social">
+          <span>Find us online</span>
+          <a href="https://www.tiktok.com/@mithila.chiya.pan" target="_blank" rel="noopener noreferrer">TikTok <span aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/mithilachiyapanchayat/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="https://www.facebook.com/100086341957090" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Mithila Chiya Panchayat</span>
+        <span>Made for good company <span aria-hidden="true">♡</span></span>
+        <a href="tel:+9779747717964">+977 9747717964</a>
+      </div>
+    </footer>
+  </body>
+</html>
