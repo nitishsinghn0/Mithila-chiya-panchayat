@@ -18,6 +18,25 @@ if (menuToggle && primaryNav) {
   });
 }
 
+const siteHeader = document.querySelector(".site-header");
+if (siteHeader) {
+  let previousScrollY = window.scrollY;
+
+  window.addEventListener("scroll", () => {
+    const currentScrollY = window.scrollY;
+    const scrollingDown = currentScrollY > previousScrollY;
+    const menuIsOpen = menuToggle?.getAttribute("aria-expanded") === "true";
+
+    if (currentScrollY <= 28 || !scrollingDown || menuIsOpen) {
+      siteHeader.classList.remove("is-hidden");
+    } else {
+      siteHeader.classList.add("is-hidden");
+    }
+
+    previousScrollY = currentScrollY;
+  }, { passive: true });
+}
+
 const year = document.querySelector("#year");
 if (year) year.textContent = String(new Date().getFullYear());
 
